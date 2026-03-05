@@ -1,0 +1,1 @@
+Seeing this text in terminal means that this message was successfully delivered to you by dotenv via the txt file.
